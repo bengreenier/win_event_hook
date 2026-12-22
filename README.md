@@ -22,7 +22,7 @@ To use `win_event_hook`, add the following to your `Cargo.toml`:
 
 ```toml
 [dependencies]
-win_event_hook = "0.1"
+win_event_hook = "0.4"
 ```
 
 Then create a configuration and install a hook, for example:
